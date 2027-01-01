@@ -16,4 +16,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://akay-travel.com/sitemap-index.xml
+Sitemap: https://tehrantur.ir/sitemap-index.xml
