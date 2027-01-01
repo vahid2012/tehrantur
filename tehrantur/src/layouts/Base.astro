@@ -13,13 +13,13 @@ const {
   title,
   description,
   canonical,
-  ogImage = 'https://akay-travel.com/og-default.jpg',
+  ogImage = 'https://tehrantur.ir/og-default.jpg',
   breadcrumbs = [],
   relatedArticles = [],
   noindex = false,
 } = Astro.props;
 
-const siteUrl = 'https://akay-travel.com';
+const siteUrl = 'https://tehrantur.ir';
 const canonicalUrl = canonical ?? new URL(Astro.url.pathname, siteUrl).href;
 const fullTitle = title.includes('آکای تراول') ? title : `${title} | آکای تراول`;
 
